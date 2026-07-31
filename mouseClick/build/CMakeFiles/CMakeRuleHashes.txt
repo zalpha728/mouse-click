@@ -1,0 +1,7 @@
+# Hashes of file build rules.
+c51168fb649f38485125e90bc0d97d6e .qt/rcc/qrc_mouseClick_translations.cpp
+e9a0bb9deee3ce56835ac01a2dfd25b4 CMakeFiles/mouseClick_autogen
+e9a0bb9deee3ce56835ac01a2dfd25b4 CMakeFiles/mouseClick_lrelease
+d93cbaa144c728c812a5482fb0f9e5eb CMakeFiles/mouseClick_lupdate
+20ad3d07319239e57cd3cb0f2092ef1e mouseClick_autogen/timestamp
+109ce7f769332f3894baee6a2a00d7c9 mouseClick_zh_CN.qm

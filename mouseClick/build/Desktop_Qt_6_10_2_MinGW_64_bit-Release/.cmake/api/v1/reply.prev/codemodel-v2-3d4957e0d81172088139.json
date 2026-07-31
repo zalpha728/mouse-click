@@ -1,0 +1,115 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-097e1ed1cd692cd7be03.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "mouseClick",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "mouseClick::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mouseClick-Release-2a10bd85f4246bad1104.json",
+					"name" : "mouseClick",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mouseClick_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mouseClick_autogen-Release-98b28bc7e5cfd87ec924.json",
+					"name" : "mouseClick_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mouseClick_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mouseClick_autogen_timestamp_deps-Release-3d6e7b6805e725391f6d.json",
+					"name" : "mouseClick_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mouseClick_lrelease::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mouseClick_lrelease-Release-7726776e238e10f90961.json",
+					"name" : "mouseClick_lrelease",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mouseClick_lupdate::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mouseClick_lupdate-Release-44492efcc0f60181fc11.json",
+					"name" : "mouseClick_lupdate",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "release_translations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-release_translations-Release-82d8a79bca2adcb036ca.json",
+					"name" : "release_translations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "update_translations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-update_translations-Release-a66f521b934c77ad668c.json",
+					"name" : "update_translations",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release",
+		"source" : "D:/myfile/Qt/mouseClick/mouseClick"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

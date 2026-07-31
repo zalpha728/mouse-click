@@ -1,0 +1,13 @@
+D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/CMakeFiles/mouseClick.dir
+D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/CMakeFiles/mouseClick_lupdate.dir
+D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/CMakeFiles/update_translations.dir
+D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/CMakeFiles/mouseClick_lrelease.dir
+D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/CMakeFiles/release_translations.dir
+D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/CMakeFiles/edit_cache.dir
+D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/CMakeFiles/rebuild_cache.dir
+D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/CMakeFiles/list_install_components.dir
+D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/CMakeFiles/install.dir
+D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/CMakeFiles/install/local.dir
+D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/CMakeFiles/install/strip.dir
+D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/CMakeFiles/mouseClick_autogen_timestamp_deps.dir
+D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/CMakeFiles/mouseClick_autogen.dir

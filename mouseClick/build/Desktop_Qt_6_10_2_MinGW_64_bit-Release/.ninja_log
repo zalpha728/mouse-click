@@ -1,0 +1,27 @@
+# ninja log v6
+6	545	8071689451705665	mouseClick_zh_CN.qm	fbd75d56527bc107
+6	545	8071689451705665	D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/mouseClick_zh_CN.qm	fbd75d56527bc107
+31	1196	8071689457279077	mouseClick_autogen/timestamp	71e60695af3497fd
+1590	5524	8071689462945376	CMakeFiles/mouseClick.dir/mainwindow.cpp.obj	f8b279098bc0003
+1616	4982	8071689463205398	CMakeFiles/mouseClick.dir/timer.cpp.obj	c8f66688fbf69f83
+31	1196	8071689457279077	mouseClick_autogen/mocs_compilation.cpp	71e60695af3497fd
+1206	1572	8071689462319202	D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/.qt/rcc/qrc_mouseClick_translations.cpp	ca634d9bffefe764
+31	1196	8071689457279077	D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/mouseClick_autogen/mocs_compilation.cpp	71e60695af3497fd
+31	1196	8071689457279077	D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/mouseClick_autogen/timestamp	71e60695af3497fd
+1206	1572	8071689462319202	.qt/rcc/qrc_mouseClick_translations.cpp	ca634d9bffefe764
+1646	1812	8071689463508970	CMakeFiles/mouseClick.dir/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/.qt/rcc/qrc_mouseClick_translations.cpp.obj	c3bd38c7f6731393
+1634	4621	8071689463396919	CMakeFiles/mouseClick.dir/helpwidget.cpp.obj	4b6829650406cff0
+1581	4898	8071689462860285	CMakeFiles/mouseClick.dir/main.cpp.obj	a569f2f376529657
+1607	6829	8071689463125393	CMakeFiles/mouseClick.dir/QHotkey/QHotkey/qhotkey_win.cpp.obj	5b3aeba60a55245e
+1572	5317	8071689462770282	CMakeFiles/mouseClick.dir/mouseClick_autogen/mocs_compilation.cpp.obj	7d85ce3a2deebdd9
+1598	5547	8071689463025423	CMakeFiles/mouseClick.dir/QHotkey/QHotkey/qhotkey.cpp.obj	a2b40a93ad15e6ed
+1625	6741	8071689463296892	CMakeFiles/mouseClick.dir/mouseclick.cpp.obj	d5d3c8b7c407fbc2
+6829	7292	8071689515338550	mouseClick.exe	7fb07bb32898e94e
+49	494	8071698374559571	mouseClick_autogen/timestamp	71e60695af3497fd
+49	494	8071698374559571	mouseClick_autogen/mocs_compilation.cpp	71e60695af3497fd
+49	494	8071698374559571	D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/mouseClick_autogen/timestamp	71e60695af3497fd
+49	494	8071698374559571	D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/mouseClick_autogen/mocs_compilation.cpp	71e60695af3497fd
+511	638	8071698379192120	CMakeFiles/mouseClick.dir/resources.rc.obj	5029f12928b35840
+502	2193	8071698379102040	CMakeFiles/mouseClick.dir/helpwidget.cpp.obj	4b6829650406cff0
+495	2617	8071698379032024	CMakeFiles/mouseClick.dir/mainwindow.cpp.obj	f8b279098bc0003
+2617	3059	8071698400247023	mouseClick.exe	324c04e206004904
