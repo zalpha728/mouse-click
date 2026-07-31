@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-Release-097e1ed1cd692cd7be03.json",
+					"jsonFile" : "directory-.-Release-ff9ea94cff65c1bd896e.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.16"
@@ -52,7 +52,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "mouseClick::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-mouseClick-Release-2a10bd85f4246bad1104.json",
+					"jsonFile" : "target-mouseClick-Release-eba25dae37a04c029b4f.json",
 					"name" : "mouseClick",
 					"projectIndex" : 0
 				},

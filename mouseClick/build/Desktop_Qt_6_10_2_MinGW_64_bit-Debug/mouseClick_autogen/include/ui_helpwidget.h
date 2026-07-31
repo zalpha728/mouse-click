@@ -55,7 +55,7 @@ public:
 
     void retranslateUi(QWidget *HelpWidget)
     {
-        HelpWidget->setWindowTitle(QCoreApplication::translate("HelpWidget", "Form", nullptr));
+        HelpWidget->setWindowTitle(QCoreApplication::translate("HelpWidget", "\345\270\256\345\212\251", nullptr));
         label->setText(QCoreApplication::translate("HelpWidget", "\345\234\250\344\270\212\346\226\271\350\276\223\345\205\245\346\240\217\350\276\223\345\205\245\347\202\271\345\207\273\351\241\272\345\272\217", nullptr));
         label_2->setText(QCoreApplication::translate("HelpWidget", "L\344\270\272\345\267\246\351\224\256\357\274\214R\344\270\272\345\217\263\351\224\256", nullptr));
         label_3->setText(QCoreApplication::translate("HelpWidget", "\350\276\223\345\205\245\345\205\266\344\273\226\351\235\236\346\263\225\345\206\205\345\256\271\344\274\232\350\207\252\345\212\250\350\267\263\350\277\207", nullptr));

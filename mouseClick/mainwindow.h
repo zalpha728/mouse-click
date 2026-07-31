@@ -5,6 +5,7 @@
 #include <QEvent>
 #include <QKeyEvent>
 #include <QPushButton>
+#include <QTimer>
 #include <vector>
 #include <QString>
 
@@ -53,5 +54,8 @@ private:
     bool m_isPeriodMode = false;  // false=频率(Hz)模式, true=周期(ms)模式
     RecordState m_recordState = RecordState::None;
     QPushButton *m_recordingBtn = nullptr;  // 当前正在录制的按钮
+    QTimer *m_statusTimer = nullptr;         // 状态轮询定时器
+
+    void updateStatusIndicator();
 };
 #endif // MAINWINDOW_H

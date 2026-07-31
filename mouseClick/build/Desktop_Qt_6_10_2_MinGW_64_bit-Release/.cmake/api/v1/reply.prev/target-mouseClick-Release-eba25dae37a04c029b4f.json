@@ -39,7 +39,7 @@
 			"CMakeLists.txt",
 			"D:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsTargets.cmake",
 			"D:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake",
-			"D:/Qt/6.10.2/mingw_64/lib/cmake/Qt6/Qt6Config.cmake",
+			"build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/.qtcreator/cmake-helper/maintenance_tool_provider.cmake",
 			"D:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Core/Qt6CoreTargets.cmake",
 			"D:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfig.cmake",
 			"D:/Qt/6.10.2/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateTargets.cmake",
@@ -101,34 +101,30 @@
 				"parent" : 0
 			},
 			{
+				"command" : 8,
 				"file" : 4,
+				"line" : 234,
 				"parent" : 7
 			},
 			{
-				"command" : 8,
-				"file" : 4,
-				"line" : 241,
-				"parent" : 8
-			},
-			{
 				"file" : 3,
-				"parent" : 9
+				"parent" : 8
 			},
 			{
 				"command" : 7,
 				"file" : 3,
 				"line" : 52,
-				"parent" : 10
+				"parent" : 9
 			},
 			{
 				"file" : 2,
-				"parent" : 11
+				"parent" : 10
 			},
 			{
 				"command" : 6,
 				"file" : 2,
 				"line" : 61,
-				"parent" : 12
+				"parent" : 11
 			},
 			{
 				"command" : 5,
@@ -139,55 +135,61 @@
 			{
 				"command" : 8,
 				"file" : 4,
-				"line" : 241,
-				"parent" : 8
+				"line" : 234,
+				"parent" : 7
 			},
 			{
 				"file" : 6,
-				"parent" : 15
+				"parent" : 14
 			},
 			{
 				"command" : 7,
 				"file" : 6,
 				"line" : 54,
-				"parent" : 16
+				"parent" : 15
 			},
 			{
 				"file" : 5,
-				"parent" : 17
+				"parent" : 16
 			},
 			{
 				"command" : 6,
 				"file" : 5,
 				"line" : 61,
-				"parent" : 18
+				"parent" : 17
 			},
 			{
 				"command" : 7,
 				"file" : 6,
 				"line" : 42,
-				"parent" : 16
+				"parent" : 15
 			},
 			{
 				"file" : 11,
-				"parent" : 20
+				"parent" : 19
 			},
 			{
 				"command" : 10,
 				"file" : 11,
 				"line" : 51,
-				"parent" : 21
+				"parent" : 20
 			},
 			{
 				"command" : 9,
 				"file" : 10,
 				"line" : 142,
-				"parent" : 22
+				"parent" : 21
 			},
 			{
 				"command" : 8,
 				"file" : 9,
 				"line" : 76,
+				"parent" : 22
+			},
+			{
+				"command" : 8,
+				"file" : 4,
+				"line" : 252,
 				"parent" : 23
 			},
 			{
@@ -220,7 +222,7 @@
 				"command" : 7,
 				"file" : 3,
 				"line" : 40,
-				"parent" : 10
+				"parent" : 9
 			},
 			{
 				"file" : 14,
@@ -245,24 +247,30 @@
 				"parent" : 33
 			},
 			{
-				"file" : 13,
+				"command" : 8,
+				"file" : 4,
+				"line" : 252,
 				"parent" : 34
+			},
+			{
+				"file" : 13,
+				"parent" : 35
 			},
 			{
 				"command" : 7,
 				"file" : 13,
 				"line" : 52,
-				"parent" : 35
+				"parent" : 36
 			},
 			{
 				"file" : 12,
-				"parent" : 36
+				"parent" : 37
 			},
 			{
 				"command" : 6,
 				"file" : 12,
 				"line" : 61,
-				"parent" : 37
+				"parent" : 38
 			},
 			{
 				"command" : 11,
@@ -279,85 +287,85 @@
 				"command" : 15,
 				"file" : 16,
 				"line" : 1,
-				"parent" : 40
+				"parent" : 41
 			},
 			{
 				"command" : 14,
 				"file" : 15,
 				"line" : 900,
-				"parent" : 41
+				"parent" : 42
 			},
 			{
 				"command" : 13,
 				"file" : 0,
 				"line" : 2215,
-				"parent" : 42
+				"parent" : 43
 			},
 			{
 				"command" : 12,
 				"file" : 0,
 				"line" : 2290,
-				"parent" : 43
+				"parent" : 44
 			},
 			{
 				"command" : 17,
 				"file" : 15,
 				"line" : 933,
-				"parent" : 41
+				"parent" : 42
 			},
 			{
 				"command" : 16,
 				"file" : 0,
 				"line" : 405,
-				"parent" : 45
+				"parent" : 46
 			},
 			{
 				"command" : 14,
 				"file" : 0,
 				"line" : 2430,
-				"parent" : 46
+				"parent" : 47
 			},
 			{
 				"command" : 13,
 				"file" : 0,
 				"line" : 2215,
-				"parent" : 47
+				"parent" : 48
 			},
 			{
 				"command" : 12,
 				"file" : 0,
 				"line" : 2290,
-				"parent" : 48
+				"parent" : 49
 			},
 			{
 				"command" : 14,
 				"file" : 0,
 				"line" : 2499,
-				"parent" : 46
+				"parent" : 47
 			},
 			{
 				"command" : 13,
 				"file" : 0,
 				"line" : 2215,
-				"parent" : 50
+				"parent" : 51
 			},
 			{
 				"command" : 12,
 				"file" : 0,
 				"line" : 2290,
-				"parent" : 51
+				"parent" : 52
 			},
 			{
 				"command" : 18,
 				"file" : 0,
 				"line" : 2625,
-				"parent" : 46
+				"parent" : 47
 			},
 			{
 				"command" : 12,
 				"file" : 0,
 				"line" : 2165,
-				"parent" : 53
+				"parent" : 54
 			}
 		]
 	},
@@ -367,17 +375,17 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "-g"
+					"fragment" : "-O3 -DNDEBUG -fdiagnostics-color=always"
 				}
 			],
 			"defines" : 
 			[
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "MINGW_HAS_SECURE_API=1"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "QT_CORE_LIB"
 				},
 				{
@@ -385,35 +393,39 @@
 					"define" : "QT_GUI_LIB"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "QT_NEEDS_QMAIN"
+				},
+				{
+					"backtrace" : 13,
+					"define" : "QT_NO_DEBUG"
 				},
 				{
 					"backtrace" : 6,
 					"define" : "QT_WIDGETS_LIB"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "UNICODE"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "WIN32"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "WIN64"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "_ENABLE_EXTENDED_ALIGNED_STORAGE"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "_UNICODE"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "_WIN64"
 				}
 			],
@@ -421,24 +433,24 @@
 			[
 				{
 					"backtrace" : 0,
-					"path" : "D:/myfile/Qt/mouseClick/mouseClick/build/mouseClick_autogen/include"
+					"path" : "D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/mouseClick_autogen/include"
 				},
 				{
-					"backtrace" : 39,
+					"backtrace" : 40,
 					"path" : "D:/myfile/Qt/mouseClick/mouseClick/QHotkey/QHotkey"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"isSystem" : true,
 					"path" : "D:/Qt/6.10.2/mingw_64/include/QtCore"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"isSystem" : true,
 					"path" : "D:/Qt/6.10.2/mingw_64/include"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"isSystem" : true,
 					"path" : "D:/Qt/6.10.2/mingw_64/mkspecs/win32-g++"
 				},
@@ -471,11 +483,11 @@
 			"defines" : 
 			[
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "MINGW_HAS_SECURE_API=1"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "QT_CORE_LIB"
 				},
 				{
@@ -483,35 +495,39 @@
 					"define" : "QT_GUI_LIB"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "QT_NEEDS_QMAIN"
+				},
+				{
+					"backtrace" : 13,
+					"define" : "QT_NO_DEBUG"
 				},
 				{
 					"backtrace" : 6,
 					"define" : "QT_WIDGETS_LIB"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "UNICODE"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "WIN32"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "WIN64"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "_ENABLE_EXTENDED_ALIGNED_STORAGE"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "_UNICODE"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"define" : "_WIN64"
 				}
 			],
@@ -519,24 +535,24 @@
 			[
 				{
 					"backtrace" : 0,
-					"path" : "D:/myfile/Qt/mouseClick/mouseClick/build/mouseClick_autogen/include"
+					"path" : "D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/mouseClick_autogen/include"
 				},
 				{
-					"backtrace" : 39,
+					"backtrace" : 40,
 					"path" : "D:/myfile/Qt/mouseClick/mouseClick/QHotkey/QHotkey"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"isSystem" : true,
 					"path" : "D:/Qt/6.10.2/mingw_64/include/QtCore"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"isSystem" : true,
 					"path" : "D:/Qt/6.10.2/mingw_64/include"
 				},
 				{
-					"backtrace" : 14,
+					"backtrace" : 13,
 					"isSystem" : true,
 					"path" : "D:/Qt/6.10.2/mingw_64/mkspecs/win32-g++"
 				},
@@ -588,7 +604,7 @@
 		"commandFragments" : 
 		[
 			{
-				"fragment" : "-g",
+				"fragment" : "-O3 -DNDEBUG",
 				"role" : "flags"
 			},
 			{
@@ -606,22 +622,22 @@
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 13,
+				"backtrace" : 12,
 				"fragment" : "D:\\Qt\\6.10.2\\mingw_64\\lib\\libQt6Gui.a",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 14,
+				"backtrace" : 13,
 				"fragment" : "D:\\Qt\\6.10.2\\mingw_64\\lib\\libQt6Core.a",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 19,
+				"backtrace" : 18,
 				"fragment" : "-lmpr",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 19,
+				"backtrace" : 18,
 				"fragment" : "-luserenv",
 				"role" : "libraries"
 			},
@@ -641,22 +657,22 @@
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 38,
+				"backtrace" : 39,
 				"fragment" : "-ld3d11",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 38,
+				"backtrace" : 39,
 				"fragment" : "-ldxgi",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 38,
+				"backtrace" : 39,
 				"fragment" : "-ldxguid",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 38,
+				"backtrace" : 39,
 				"fragment" : "-ld3d12",
 				"role" : "libraries"
 			},
@@ -714,14 +730,26 @@
 			]
 		},
 		{
-			"name" : "",
+			"name" : "Forms",
 			"sourceIndexes" : 
 			[
 				4,
-				15,
+				15
+			]
+		},
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
 				17,
-				18,
 				19
+			]
+		},
+		{
+			"name" : "Resources",
+			"sourceIndexes" : 
+			[
+				18
 			]
 		},
 		{
@@ -740,7 +768,7 @@
 			"backtrace" : 0,
 			"compileGroupIndex" : 0,
 			"isGenerated" : true,
-			"path" : "build/mouseClick_autogen/mocs_compilation.cpp",
+			"path" : "build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/mouseClick_autogen/mocs_compilation.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
@@ -832,64 +860,64 @@
 			"sourceGroupIndex" : 1
 		},
 		{
-			"backtrace" : 44,
+			"backtrace" : 45,
 			"path" : "mouseClick_zh_CN.ts",
-			"sourceGroupIndex" : 3
+			"sourceGroupIndex" : 4
 		},
 		{
-			"backtrace" : 49,
+			"backtrace" : 50,
 			"isGenerated" : true,
-			"path" : "build/.qt/rcc/mouseClick_translations.qrc",
-			"sourceGroupIndex" : 3
+			"path" : "build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/.qt/rcc/mouseClick_translations.qrc",
+			"sourceGroupIndex" : 5
 		},
 		{
-			"backtrace" : 52,
+			"backtrace" : 53,
 			"isGenerated" : true,
-			"path" : "build/mouseClick_zh_CN.qm",
-			"sourceGroupIndex" : 3
+			"path" : "build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/mouseClick_zh_CN.qm",
+			"sourceGroupIndex" : 4
 		},
 		{
-			"backtrace" : 54,
+			"backtrace" : 55,
 			"compileGroupIndex" : 0,
 			"isGenerated" : true,
-			"path" : "build/.qt/rcc/qrc_mouseClick_translations.cpp",
+			"path" : "build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/.qt/rcc/qrc_mouseClick_translations.cpp",
 			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "build/mouseClick_autogen/include/ui_mainwindow.h",
+			"path" : "build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/mouseClick_autogen/include/ui_mainwindow.h",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "build/mouseClick_autogen/include/ui_helpwidget.h",
+			"path" : "build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/mouseClick_autogen/include/ui_helpwidget.h",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "build/mouseClick_autogen/timestamp",
+			"path" : "build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/mouseClick_autogen/timestamp",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "build/mouseClick_zh_CN.qm.rule",
-			"sourceGroupIndex" : 4
+			"path" : "build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/mouseClick_zh_CN.qm.rule",
+			"sourceGroupIndex" : 6
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "build/.qt/rcc/qrc_mouseClick_translations.cpp.rule",
-			"sourceGroupIndex" : 4
+			"path" : "build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/.qt/rcc/qrc_mouseClick_translations.cpp.rule",
+			"sourceGroupIndex" : 6
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "build/mouseClick_autogen/timestamp.rule",
-			"sourceGroupIndex" : 4
+			"path" : "build/Desktop_Qt_6_10_2_MinGW_64_bit-Release/mouseClick_autogen/timestamp.rule",
+			"sourceGroupIndex" : 6
 		}
 	],
 	"type" : "EXECUTABLE"

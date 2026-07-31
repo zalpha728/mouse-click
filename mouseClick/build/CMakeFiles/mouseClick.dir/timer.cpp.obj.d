@@ -435,6 +435,8 @@ CMakeFiles/mouseClick.dir/timer.cpp.obj: \
  D:/Qt/6.10.2/mingw_64/include/QtWidgets/QPushButton \
  D:/Qt/6.10.2/mingw_64/include/QtWidgets/qpushbutton.h \
  D:/Qt/6.10.2/mingw_64/include/QtWidgets/qabstractbutton.h \
+ D:/Qt/6.10.2/mingw_64/include/QtCore/QTimer \
+ D:/Qt/6.10.2/mingw_64/include/QtCore/qtimer.h \
  D:/Qt/6.10.2/mingw_64/include/QtCore/QString \
  D:/Qt/6.10.2/mingw_64/include/QtCore/qstring.h \
  D:\myfile\Qt\mouseClick\mouseClick\helpwidget.h \

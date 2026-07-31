@@ -10,6 +10,7 @@ D:/myfile/Qt/mouseClick/mouseClick/build/mouseClick_autogen/EWIEGA46WW/moc_mainw
   D:/Qt/6.10.2/mingw_64/include/QtCore/QSizeF \
   D:/Qt/6.10.2/mingw_64/include/QtCore/QString \
   D:/Qt/6.10.2/mingw_64/include/QtCore/QThread \
+  D:/Qt/6.10.2/mingw_64/include/QtCore/QTimer \
   D:/Qt/6.10.2/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.10.2/mingw_64/include/QtCore/q20functional.h \
   D:/Qt/6.10.2/mingw_64/include/QtCore/q20iterator.h \
@@ -133,6 +134,7 @@ D:/myfile/Qt/mouseClick/mouseClick/build/mouseClick_autogen/EWIEGA46WW/moc_mainw
   D:/Qt/6.10.2/mingw_64/include/QtCore/qtextstream.h \
   D:/Qt/6.10.2/mingw_64/include/QtCore/qtformat_impl.h \
   D:/Qt/6.10.2/mingw_64/include/QtCore/qthread.h \
+  D:/Qt/6.10.2/mingw_64/include/QtCore/qtimer.h \
   D:/Qt/6.10.2/mingw_64/include/QtCore/qtmetamacros.h \
   D:/Qt/6.10.2/mingw_64/include/QtCore/qtnoop.h \
   D:/Qt/6.10.2/mingw_64/include/QtCore/qtpreprocessorsupport.h \

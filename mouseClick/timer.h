@@ -35,6 +35,8 @@ public:
     double getPeriodS() const;
     double getTimeoutS() const;
 
+    bool isRunning() const { return m_running; }
+
 private slots:
     void runLoop();
 

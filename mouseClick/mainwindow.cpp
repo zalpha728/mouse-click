@@ -188,6 +188,11 @@ MainWindow::MainWindow(QWidget *parent)
         setFocus();  // 让主窗口获取焦点以接收按键事件
         m_recordingBtn->setStyleSheet("color: red;");
     });
+
+    // 状态指示器：每 200ms 轮询 Timer 运行状态
+    m_statusTimer = new QTimer(this);
+    connect(m_statusTimer, &QTimer::timeout, this, &MainWindow::updateStatusIndicator);
+    m_statusTimer->start(200);
 }
 
 MainWindow::~MainWindow()
@@ -305,5 +310,16 @@ void MainWindow::applyRecordedShortcut(Qt::Key key, Qt::KeyboardModifiers mods)
     if (m_recordingBtn) {
         m_recordingBtn->setStyleSheet("");
         m_recordingBtn = nullptr;
+    }
+}
+
+void MainWindow::updateStatusIndicator()
+{
+    if (Timer::timer().isRunning()) {
+        ui->statusLabel->setText("● 连点中");
+        ui->statusLabel->setStyleSheet("color: red;");
+    } else {
+        ui->statusLabel->setText("● 空闲");
+        ui->statusLabel->setStyleSheet("color: green;");
     }
 }

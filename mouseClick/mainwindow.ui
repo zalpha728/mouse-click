@@ -10,9 +10,9 @@
     <height>400</height>
    </rect>
   </property>
-   <property name="windowTitle">
-    <string>鼠标连点器</string>
-   </property>
+  <property name="windowTitle">
+   <string>鼠标连点器</string>
+  </property>
   <widget class="QWidget" name="centralwidget">
    <widget class="QLabel" name="label">
     <property name="geometry">
@@ -276,9 +276,9 @@
    <widget class="QPushButton" name="startShortcutBtn">
     <property name="geometry">
      <rect>
-      <x>104</x>
+      <x>114</x>
       <y>268</y>
-      <width>171</width>
+      <width>161</width>
       <height>20</height>
      </rect>
     </property>
@@ -294,9 +294,9 @@
    <widget class="QPushButton" name="stopShortcutBtn">
     <property name="geometry">
      <rect>
-      <x>104</x>
+      <x>114</x>
       <y>298</y>
-      <width>171</width>
+      <width>161</width>
       <height>20</height>
      </rect>
     </property>
@@ -307,6 +307,28 @@
     </property>
     <property name="text">
      <string>Ctrl+Alt+W</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="statusLabel">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>340</y>
+      <width>300</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>14</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="text">
+     <string>● 空闲</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignmentFlag::AlignCenter</set>
     </property>
    </widget>
   </widget>

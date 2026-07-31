@@ -113,6 +113,13 @@ build CMakeFiles/mouseClick.dir/helpwidget.cpp.obj: CXX_COMPILER__mouseClick_uns
   OBJECT_DIR = CMakeFiles\mouseClick.dir
   OBJECT_FILE_DIR = CMakeFiles\mouseClick.dir
 
+build CMakeFiles/mouseClick.dir/resources.rc.obj: RC_COMPILER__mouseClick_unscanned_Debug D$:/myfile/Qt/mouseClick/mouseClick/resources.rc || cmake_object_order_depends_target_mouseClick
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_QML_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\mouseClick.dir\resources.rc.obj.d
+  INCLUDES = -I D:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/mouseClick_autogen/include -I D:/myfile/Qt/mouseClick/mouseClick/QHotkey/QHotkey -I D:/Qt/6.10.2/mingw_64/include/QtCore -I D:/Qt/6.10.2/mingw_64/include -I D:/Qt/6.10.2/mingw_64/mkspecs/win32-g++ -I D:/Qt/6.10.2/mingw_64/include/QtWidgets -I D:/Qt/6.10.2/mingw_64/include/QtGui
+  OBJECT_DIR = CMakeFiles\mouseClick.dir
+  OBJECT_FILE_DIR = CMakeFiles\mouseClick.dir
+
 build CMakeFiles/mouseClick.dir/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/qrc_mouseClick_translations.cpp.obj: CXX_COMPILER__mouseClick_unscanned_Debug D$:/myfile/Qt/mouseClick/mouseClick/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/qrc_mouseClick_translations.cpp || cmake_object_order_depends_target_mouseClick
   DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_QML_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
   DEP_FILE = CMakeFiles\mouseClick.dir\build\Desktop_Qt_6_10_2_MinGW_64_bit-Debug\.qt\rcc\qrc_mouseClick_translations.cpp.obj.d
@@ -129,7 +136,7 @@ build CMakeFiles/mouseClick.dir/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/r
 #############################################
 # Link the executable mouseClick.exe
 
-build mouseClick.exe: CXX_EXECUTABLE_LINKER__mouseClick_Debug CMakeFiles/mouseClick.dir/mouseClick_autogen/mocs_compilation.cpp.obj CMakeFiles/mouseClick.dir/main.cpp.obj CMakeFiles/mouseClick.dir/mainwindow.cpp.obj CMakeFiles/mouseClick.dir/QHotkey/QHotkey/qhotkey.cpp.obj CMakeFiles/mouseClick.dir/QHotkey/QHotkey/qhotkey_win.cpp.obj CMakeFiles/mouseClick.dir/timer.cpp.obj CMakeFiles/mouseClick.dir/mouseclick.cpp.obj CMakeFiles/mouseClick.dir/helpwidget.cpp.obj CMakeFiles/mouseClick.dir/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/qrc_mouseClick_translations.cpp.obj | D$:/Qt/6.10.2/mingw_64/lib/libQt6Widgets.a D$:/Qt/6.10.2/mingw_64/lib/libQt6Gui.a D$:/Qt/6.10.2/mingw_64/lib/libQt6Core.a D$:/Qt/6.10.2/mingw_64/lib/libQt6EntryPoint.a || mouseClick_autogen mouseClick_autogen_timestamp_deps
+build mouseClick.exe: CXX_EXECUTABLE_LINKER__mouseClick_Debug CMakeFiles/mouseClick.dir/mouseClick_autogen/mocs_compilation.cpp.obj CMakeFiles/mouseClick.dir/main.cpp.obj CMakeFiles/mouseClick.dir/mainwindow.cpp.obj CMakeFiles/mouseClick.dir/QHotkey/QHotkey/qhotkey.cpp.obj CMakeFiles/mouseClick.dir/QHotkey/QHotkey/qhotkey_win.cpp.obj CMakeFiles/mouseClick.dir/timer.cpp.obj CMakeFiles/mouseClick.dir/mouseclick.cpp.obj CMakeFiles/mouseClick.dir/helpwidget.cpp.obj CMakeFiles/mouseClick.dir/resources.rc.obj CMakeFiles/mouseClick.dir/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/qrc_mouseClick_translations.cpp.obj | D$:/Qt/6.10.2/mingw_64/lib/libQt6Widgets.a D$:/Qt/6.10.2/mingw_64/lib/libQt6Gui.a D$:/Qt/6.10.2/mingw_64/lib/libQt6Core.a D$:/Qt/6.10.2/mingw_64/lib/libQt6EntryPoint.a || mouseClick_autogen mouseClick_autogen_timestamp_deps
   FLAGS = -g
   LINK_FLAGS = -mwindows
   LINK_LIBRARIES = D:/Qt/6.10.2/mingw_64/lib/libQt6Widgets.a  -luser32  D:/Qt/6.10.2/mingw_64/lib/libQt6Gui.a  D:/Qt/6.10.2/mingw_64/lib/libQt6Core.a  -lmpr  -luserenv  -lmingw32  D:/Qt/6.10.2/mingw_64/lib/libQt6EntryPoint.a  -lshell32  -ld3d11  -ldxgi  -ldxguid  -ld3d12  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32

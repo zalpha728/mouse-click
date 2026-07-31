@@ -43,6 +43,7 @@ public:
     QLabel *label_6;
     QPushButton *startShortcutBtn;
     QPushButton *stopShortcutBtn;
+    QLabel *statusLabel;
     QMenuBar *menubar;
     QStatusBar *statusbar;
 
@@ -124,6 +125,14 @@ public:
         stopShortcutBtn->setObjectName("stopShortcutBtn");
         stopShortcutBtn->setGeometry(QRect(104, 298, 171, 20));
         stopShortcutBtn->setFont(font1);
+        statusLabel = new QLabel(centralwidget);
+        statusLabel->setObjectName("statusLabel");
+        statusLabel->setGeometry(QRect(0, 340, 300, 30));
+        QFont font2;
+        font2.setPointSize(14);
+        font2.setBold(true);
+        statusLabel->setFont(font2);
+        statusLabel->setAlignment(Qt::AlignCenter);
         MainWindow->setCentralWidget(centralwidget);
         menubar = new QMenuBar(MainWindow);
         menubar->setObjectName("menubar");
@@ -156,6 +165,7 @@ public:
         label_6->setText(QCoreApplication::translate("MainWindow", "\345\201\234\346\255\242\350\277\236\347\202\271\357\274\232", nullptr));
         startShortcutBtn->setText(QCoreApplication::translate("MainWindow", "Ctrl+Alt+Q", nullptr));
         stopShortcutBtn->setText(QCoreApplication::translate("MainWindow", "Ctrl+Alt+W", nullptr));
+        statusLabel->setText(QCoreApplication::translate("MainWindow", "\342\227\217 \347\251\272\351\227\262", nullptr));
     } // retranslateUi
 
 };
