@@ -20,7 +20,7 @@ if(WIN32)
     set(QHOTKEY_PLATFORM_SOURCES
         QHotkey/QHotkey/qhotkey_win.cpp
     )
-    set(QHOTKEY_PLATFORM_LIBS user32)          # Windows 需要 user32 库
+    set(QHOTKEY_PLATFORM_LIBS user32 winmm)   # user32: RegisterHotKey; winmm: timeBeginPeriod 高精度定时
 elseif(APPLE)
     set(QHOTKEY_PLATFORM_SOURCES
         QHotkey/QHotkey/qhotkey_mac.cpp
@@ -47,8 +47,12 @@ qt_add_executable(mouseClick
     timer.h timer.cpp
     mouseclick.h mouseclick.cpp
     helpwidget.h helpwidget.cpp helpwidget.ui
-    resources.rc
 )
+
+# Windows 图标/版本资源仅在 Windows 下编译
+if(WIN32)
+    target_sources(mouseClick PRIVATE resources.rc)
+endif()
 
 # 让 #include "qhotkey.h" 能直接找到头文件（假设你的代码里是这样引用的）
 target_include_directories(mouseClick PRIVATE QHotkey/QHotkey)

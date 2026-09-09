@@ -1,0 +1,16 @@
+# ---- Build output ----
+build/
+mouseClick/build/
+*.exe
+*.obj
+*.o
+*.a
+*.lib
+
+# ---- IDE / tooling ----
+.cache/
+.qtcreator/
+*.user
+
+# ---- Installer artifacts (keep the .iss source) ----
+release/*.exe
